@@ -1,0 +1,1368 @@
+[
+  {
+    "id": "glance",
+    "topic": "body",
+    "title": "A glance away",
+    "keys": "looking away eye contact attention bored ignoring gaze window lies lying café cafe",
+    "refs": [
+      "eyes",
+      "gaze",
+      "look",
+      "myths"
+    ],
+    "art": "cafe",
+    "scene": "You’re telling a story at a café. Your friend’s eyes shift, then they turn towards the window. Both hands stay on their cup. Are they still listening?",
+    "read": "Looking away can make it easier to think or listen. Something outside might also have caught their attention.",
+    "mix": "It’s easy to read a glance away as boredom. Where someone looks tells you very little about their interest or honesty.",
+    "cases": [
+      {
+        "label": "A question",
+        "detail": "“What happened to your bike after that?”",
+        "meaning": "They picked up a detail from your story. You can carry on without waiting for eye contact.",
+        "phrase": "“I found it at the station the next day.”"
+      },
+      {
+        "label": "A bus arrives",
+        "detail": "“Oh, that’s my bus!”",
+        "meaning": "They may need to go, even if they want to hear the rest. Give them a chance to leave.",
+        "phrase": "“We can finish the story later.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Keep telling the story.",
+        "note": "If this is how your friend usually listens, there may be nothing to change. Pause if they ask you to."
+      },
+      {
+        "text": "Pause and ask, “Want the rest?”",
+        "note": "A short choice leaves room for either answer. You can leave their eye contact out of it."
+      }
+    ],
+    "detail": "Eye contact and listening",
+    "starter": "“Is this still a good time for my story?”"
+  },
+  {
+    "id": "arms",
+    "topic": "body",
+    "title": "Folded arms",
+    "keys": "crossed arms cold angry defensive posture annoyed closed off",
+    "refs": [
+      "myths",
+      "patterns"
+    ],
+    "art": "arms",
+    "scene": "You suggest a walk by the sea. Your friend moves their arms from their sides and folds them across their chest.",
+    "read": "They may be chilly, comfortable in that position or unsure about the walk.",
+    "mix": "Folded arms alone are weak evidence of defensiveness. Their answer matters more.",
+    "cases": [
+      {
+        "label": "A cold breeze",
+        "detail": "Their sleeves blow in the wind. “I left my coat inside.”",
+        "meaning": "Warmth may be the immediate issue. Offer a choice of places.",
+        "phrase": "“Would you like to sit inside?”"
+      },
+      {
+        "label": "A different plan",
+        "detail": "“I’d rather stay here today.”",
+        "meaning": "That’s a clear preference. No need to work out what the posture meant.",
+        "phrase": "“Okay, let’s stay here.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask how the walk sounds.",
+        "note": "This gives your friend a chance to say what they want without explaining their posture."
+      },
+      {
+        "text": "Offer to sit indoors.",
+        "note": "This can help if the wind is uncomfortable. Leave the choice open in case the weather is fine for them."
+      }
+    ],
+    "detail": "Posture and comfort",
+    "starter": "“Would you prefer a walk or a seat inside?”"
+  },
+  {
+    "id": "nod",
+    "topic": "body",
+    "title": "A small nod",
+    "keys": "nodding yes agreement listening meeting work plans",
+    "refs": [
+      "nod",
+      "listen",
+      "repair"
+    ],
+    "art": "nod",
+    "scene": "You’re showing a colleague two dates for a workshop. They nod as you speak.",
+    "read": "A nod can mean “I’m following” or “go on”. Sometimes it accompanies agreement.",
+    "mix": "Hearing an idea and committing to it are two different things.",
+    "cases": [
+      {
+        "label": "While you speak",
+        "detail": "They nod before you’ve mentioned the second date.",
+        "meaning": "This could be encouragement to finish. Give them both options before asking for a decision.",
+        "phrase": "“The other option is Friday.”"
+      },
+      {
+        "label": "After a choice",
+        "detail": "“Friday works. I’ll put it in my calendar.”",
+        "meaning": "The words specify a date. Now you have a shared plan.",
+        "phrase": "“I’ll send the invite for Friday.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Finish listing the options.",
+        "note": "A little more information may be all they need. Wait for a choice before booking."
+      },
+      {
+        "text": "Ask, “Which day suits you?”",
+        "note": "This checks the decision you need, without asking them to explain the nod."
+      }
+    ],
+    "detail": "Listening and agreement",
+    "starter": "“Which day works better for you?”"
+  },
+  {
+    "id": "smile",
+    "topic": "body",
+    "title": "A smile with a no",
+    "keys": "smiling polite uncomfortable face refusal boundaries no thanks",
+    "refs": [
+      "face",
+      "bound"
+    ],
+    "art": "",
+    "scene": "You offer another slice of cake. Your guest smiles and says, “No, thanks.”",
+    "read": "A smile can express warmth, enjoyment or politeness. A person can enjoy your company and still decline.",
+    "mix": "A smile does not turn a refusal into a request to be persuaded.",
+    "cases": [
+      {
+        "label": "A compliment",
+        "detail": "“That was delicious.”",
+        "meaning": "Enjoying the cake and wanting more are separate. Accept the compliment and the no.",
+        "phrase": "“I’m glad you liked it.”"
+      },
+      {
+        "label": "Changing topic",
+        "detail": "They ask about your weekend.",
+        "meaning": "The conversation has moved on. You can follow the new subject and put the cake away.",
+        "phrase": "“I went to the park. How about you?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Thank them and put the plate down.",
+        "note": "This lets the refusal stand without making them give a reason."
+      },
+      {
+        "text": "Move on to another topic.",
+        "note": "An ordinary change of subject can make it easier to say no next time too."
+      }
+    ],
+    "detail": "Politeness and refusal",
+    "starter": "“No problem. It’s lovely to have you here.”"
+  },
+  {
+    "id": "still",
+    "topic": "body",
+    "title": "A face that stays still",
+    "keys": "neutral blank expression flat angry face frown interest surprise",
+    "refs": [
+      "face",
+      "access"
+    ],
+    "art": "",
+    "scene": "You share some exciting news. Your friend’s expression barely changes.",
+    "read": "They might be taking it in. They may also show excitement more through words or actions than facial movement.",
+    "mix": "A quiet face can look like disappointment even when someone is pleased.",
+    "cases": [
+      {
+        "label": "An invitation",
+        "detail": "“Let’s celebrate! Can I make dinner?”",
+        "meaning": "The offer is a clear way of sharing your excitement.",
+        "phrase": "“I’d love that. Thank you.”"
+      },
+      {
+        "label": "A pause",
+        "detail": "“That’s a lot to take in.”",
+        "meaning": "Give them time. You can still say how you feel about the news.",
+        "phrase": "“I’m excited. We can talk more later.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Share what it means to you.",
+        "note": "This gives them a way into the conversation without needing to match your expression."
+      },
+      {
+        "text": "Ask what they think.",
+        "note": "An open question can invite an honest answer. A pause before the answer is fine too."
+      }
+    ],
+    "detail": "Facial expression and interest",
+    "starter": "“I’m really excited. How does it sound to you?”"
+  },
+  {
+    "id": "movement",
+    "topic": "body",
+    "title": "Hands that keep moving",
+    "keys": "fidgeting tapping fingers ring rocking stimming nervous bored restless pen autistic",
+    "refs": [
+      "movement",
+      "access",
+      "sharing"
+    ],
+    "art": "",
+    "scene": "During a study session, a friend turns a ring around their finger again and again.",
+    "read": "Repetitive movement can help someone focus, feel grounded or enjoy a sensation. It can also be a habit.",
+    "mix": "Fidgeting alone cannot tell you whether someone is anxious or paying attention.",
+    "cases": [
+      {
+        "label": "Working together",
+        "detail": "They explain the next step while turning the ring.",
+        "meaning": "The movement and the conversation can continue together. There’s no need to comment on the ring.",
+        "phrase": "“Let’s try that step.”"
+      },
+      {
+        "label": "Too much noise",
+        "detail": "“It’s loud in here. Can we move?”",
+        "meaning": "The useful information is their request for less noise. Leave their movement up to them.",
+        "phrase": "“Let’s find a quieter spot.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Carry on with the work.",
+        "note": "Harmless movement needs no correction. Check the work itself if you need to know where you both are."
+      },
+      {
+        "text": "Offer everyone a break.",
+        "note": "A general offer keeps the choice open and avoids singling anyone out for moving."
+      }
+    ],
+    "detail": "Fidgeting and focus",
+    "starter": "“Should we keep going or take a break?”"
+  },
+  {
+    "id": "laugh",
+    "topic": "body",
+    "title": "A laugh at an awkward time",
+    "keys": "nervous laughter laughing embarrassment joke teasing mockery",
+    "refs": [
+      "laugh",
+      "repair"
+    ],
+    "art": "",
+    "scene": "You tell a friend you missed your stop. They give a quick laugh.",
+    "read": "They may be picturing the situation, recognising their own experience or trying to ease an awkward moment.",
+    "mix": "A laugh can feel hurtful without proving someone meant to mock you.",
+    "cases": [
+      {
+        "label": "A shared story",
+        "detail": "“I did that yesterday too!”",
+        "meaning": "They might be trying to connect through a shared experience.",
+        "phrase": "“Really? How far did you get?”"
+      },
+      {
+        "label": "It still hurts",
+        "detail": "You feel upset and want them to understand.",
+        "meaning": "You can name the impact without having to establish their intention.",
+        "phrase": "“I’m still upset about it. Could we skip the jokes?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask what made them laugh.",
+        "note": "A curious question can clear up a misunderstanding, if you feel comfortable asking."
+      },
+      {
+        "text": "Explain how you feel.",
+        "note": "You can ask for a change in the conversation even when their reason for laughing is unclear."
+      }
+    ],
+    "detail": "Humour and hurt feelings",
+    "starter": "“I’m still upset about it. Could we skip the jokes?”"
+  },
+  {
+    "id": "time",
+    "topic": "body",
+    "title": "Glancing at a watch",
+    "keys": "watch checking time phone bored end conversation leaving feet door",
+    "refs": [
+      "end",
+      "myths"
+    ],
+    "art": "",
+    "scene": "As you chat after a class, someone checks the time twice.",
+    "read": "They might be keeping track of a bus, waiting for a message or thinking about leaving.",
+    "mix": "You can offer a way to end a chat without deciding that you’ve bored someone.",
+    "cases": [
+      {
+        "label": "A deadline",
+        "detail": "“I need to be at work in ten minutes.”",
+        "meaning": "A brief goodbye would give them time to go.",
+        "phrase": "“I’ll let you get going. See you next week.”"
+      },
+      {
+        "label": "Time to spare",
+        "detail": "“I’m early for my lift. What were you saying?”",
+        "meaning": "They’ve invited you to continue. You can also leave if you need to.",
+        "phrase": "“I was asking about the next class.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask, “Do you have time for one more thing?”",
+        "note": "This makes the time question clear and gives them a chance to leave."
+      },
+      {
+        "text": "End the chat warmly.",
+        "note": "You’re allowed to finish a conversation too. A friendly goodbye can be enough."
+      }
+    ],
+    "detail": "Attention and time limits",
+    "starter": "“Do you have time for one more thing?”"
+  },
+  {
+    "id": "volume",
+    "topic": "words",
+    "title": "A louder voice",
+    "keys": "noise shouting anger hearing market volume loud tone irritated",
+    "refs": [
+      "noise",
+      "voice"
+    ],
+    "art": "market",
+    "scene": "At a busy market, your friend repeats a question much louder than before. You cup a hand behind your ear.",
+    "read": "People often raise their voices over background noise. They might be trying to reach you or feeling frustrated.",
+    "mix": "Loudness and anger can sound similar. You can ask for a change whatever the reason.",
+    "cases": [
+      {
+        "label": "A noisy stall",
+        "detail": "A blender starts as they speak. You miss the last words.",
+        "meaning": "The noise may be getting in the way of both hearing and speaking.",
+        "phrase": "“Could we move over there? It’s quieter.”"
+      },
+      {
+        "label": "A quiet street",
+        "detail": "Outside, they say, “I’m frustrated we missed the bus.”",
+        "meaning": "They’ve named the problem. You can acknowledge it and ask for a gentler volume.",
+        "phrase": "“That’s frustrating. Can we talk a little more quietly?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Move somewhere quieter together.",
+        "note": "A change of place can help both of you hear. Check that moving works for them too."
+      },
+      {
+        "text": "Say, “I missed the last part.”",
+        "note": "This tells them exactly what needs repeating. You can ask them to type it if that’s easier."
+      }
+    ],
+    "detail": "Speaking over noise",
+    "starter": "“Could we move somewhere quieter?”"
+  },
+  {
+    "id": "irony",
+    "topic": "words",
+    "title": "“Great timing”",
+    "keys": "sarcasm sarcastic irony teasing joke tone literal meaning",
+    "refs": [
+      "irony",
+      "repair"
+    ],
+    "art": "",
+    "scene": "You walk into the kitchen. Someone says, “Great timing,” stretching out the word “great”.",
+    "read": "They might mean it warmly or be making an ironic joke. What just happened can be more useful than the sound of one word.",
+    "mix": "There is no single voice that always means sarcasm.",
+    "cases": [
+      {
+        "label": "Just in time",
+        "detail": "They hand you a plate of warm pancakes.",
+        "meaning": "The timing really does seem to work well. An ordinary thank you fits.",
+        "phrase": "“These smell lovely. Thanks!”"
+      },
+      {
+        "label": "A small mishap",
+        "detail": "The last pancake just fell on the floor.",
+        "meaning": "They may be joking about bad timing. You can respond to the mishap without having to decode the joke.",
+        "phrase": "“Oh dear. Want a hand?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask, “Good timing or bad timing?”",
+        "note": "This lets them explain their meaning in a few words."
+      },
+      {
+        "text": "Respond to what happened.",
+        "note": "You can join the moment even if you feel unsure about the joke."
+      }
+    ],
+    "detail": "Sarcasm and emphasis",
+    "starter": "“Good timing or bad timing?”"
+  },
+  {
+    "id": "hint",
+    "topic": "words",
+    "title": "“It’s a bit chilly”",
+    "keys": "indirect request hint window cold ask implied language",
+    "refs": [
+      "hint",
+      "repair"
+    ],
+    "art": "",
+    "scene": "You’re sitting by an open window. Your housemate says, “It’s a bit chilly in here.”",
+    "read": "They may be sharing how they feel or indirectly asking for the window to be closed.",
+    "mix": "A hint can sound like a plain observation. You’re allowed to ask what someone wants.",
+    "cases": [
+      {
+        "label": "Hands full",
+        "detail": "They’re carrying a tray and nod towards the window.",
+        "meaning": "A practical request is possible. You can check before changing the room for both of you.",
+        "phrase": "“Would you like me to close it?”"
+      },
+      {
+        "label": "Fresh air",
+        "detail": "“I like the breeze though. I’ll grab my jumper.”",
+        "meaning": "Their own plan gives you a reason to leave the window as it is.",
+        "phrase": "“Okay, I’ll leave it open.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Offer to close the window.",
+        "note": "An offer gives them a chance to tell you their preference."
+      },
+      {
+        "text": "Say, “I like some air. Would halfway work?”",
+        "note": "You can share your own need while checking theirs. Both people get a say."
+      }
+    ],
+    "detail": "An indirect request",
+    "starter": "“Would you like me to close the window?”"
+  },
+  {
+    "id": "flat",
+    "topic": "words",
+    "title": "A level tone",
+    "keys": "flat voice monotone pitch enthusiasm dry bored uninterested angry",
+    "refs": [
+      "voice",
+      "access"
+    ],
+    "art": "",
+    "scene": "You invite a colleague to lunch. They say “Sure” in a voice that barely changes pitch.",
+    "read": "It could be a relaxed yes, a habitual speaking style or a moment of low energy.",
+    "mix": "How excited a yes sounds is a poor measure of how much someone wants lunch.",
+    "cases": [
+      {
+        "label": "A concrete plan",
+        "detail": "They ask, “Shall we go at twelve?”",
+        "meaning": "They’ve proposed a time. You can respond to the plan.",
+        "phrase": "“Twelve works for me.”"
+      },
+      {
+        "label": "A change of mind",
+        "detail": "“Actually, I need a bit of quiet today.”",
+        "meaning": "The latest preference matters. You don’t need to work out whether the earlier yes was sincere.",
+        "phrase": "“Of course. Enjoy your break.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Suggest a time.",
+        "note": "A simple practical question can move things along without asking them to sound more enthusiastic."
+      },
+      {
+        "text": "Leave room to decide later.",
+        "note": "If plans are flexible, you could say when you’re going and let them join if they want."
+      }
+    ],
+    "detail": "Pitch and enthusiasm",
+    "starter": "“What time would work for you?”"
+  },
+  {
+    "id": "maybe",
+    "topic": "words",
+    "title": "“Maybe another time”",
+    "keys": "soft no invitation polite refusal indirect rejection dating plans busy",
+    "refs": [
+      "hint",
+      "repair",
+      "bound"
+    ],
+    "art": "",
+    "scene": "You invite a new friend for coffee on Saturday. They say, “Maybe another time.”",
+    "read": "They might be unavailable, undecided or turning down the invitation gently. Saturday is still unconfirmed.",
+    "mix": "An open-ended reply isn’t a promise to meet or a verdict on your friendship.",
+    "cases": [
+      {
+        "label": "An alternative",
+        "detail": "“I’m free on Tuesday if you are.”",
+        "meaning": "They’ve offered a new time. You can see if it works for you.",
+        "phrase": "“Tuesday afternoon would work. How about you?”"
+      },
+      {
+        "label": "No new date",
+        "detail": "They change the subject without suggesting another day.",
+        "meaning": "You can let the invitation rest. They have room to bring it up again.",
+        "phrase": "“No problem. It was nice chatting.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Leave the next step with them.",
+        "note": "One invitation is enough. They can reach out if they want to find a date."
+      },
+      {
+        "text": "Make other plans for Saturday.",
+        "note": "You don’t need to wait on an uncertain answer or ask for an explanation."
+      }
+    ],
+    "detail": "An open-ended invitation",
+    "starter": "“No pressure. Let me know if you’d like to go.”"
+  },
+  {
+    "id": "stress",
+    "topic": "words",
+    "title": "One word stands out",
+    "keys": "emphasis stress tone sentence meaning pitch contrast",
+    "refs": [
+      "voice",
+      "repair"
+    ],
+    "art": "",
+    "scene": "Someone says, “I wanted the blue one.” One word sounds longer and clearer than the others.",
+    "read": "Emphasis can draw attention to a contrast or a correction. It may also be part of someone’s usual rhythm.",
+    "mix": "A stressed word can sound sharp without being a criticism.",
+    "cases": [
+      {
+        "label": "“BLUE”",
+        "detail": "“I wanted the BLUE one.” You’re holding a green cup.",
+        "meaning": "Colour may be the detail that matters. Confirm it if several cups are nearby.",
+        "phrase": "“This blue cup here?”"
+      },
+      {
+        "label": "“I”",
+        "detail": "“I wanted the blue one.” Two people ordered drinks.",
+        "meaning": "They may be clarifying whose drink it is. Check the person as well as the colour.",
+        "phrase": "“So the blue one is yours?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask them to point to the cup.",
+        "note": "If pointing works for them, this makes the choice visible without a long explanation."
+      },
+      {
+        "text": "Repeat the detail you heard.",
+        "note": "They can confirm or correct that one part. You don’t have to ask about their tone."
+      }
+    ],
+    "detail": "Emphasis and meaning",
+    "starter": "“Is this the one you meant?”"
+  },
+  {
+    "id": "overlap",
+    "topic": "talk",
+    "title": "Starting together",
+    "keys": "interrupting talking over overlap interruption speaking turns dinner group",
+    "refs": [
+      "turn",
+      "repair"
+    ],
+    "art": "table",
+    "scene": "At dinner, you and a friend start speaking at the same time. You both stop.",
+    "read": "You may have heard the same opening. Short overlaps happen even when people are trying to take turns.",
+    "mix": "One overlap is different from repeatedly being unable to finish a thought.",
+    "cases": [
+      {
+        "label": "A shared pause",
+        "detail": "You both smile and wait.",
+        "meaning": "Either of you can offer the turn. If you want to come back to your idea, say so.",
+        "phrase": "“Go ahead. I’ve got a thought after you.”"
+      },
+      {
+        "label": "A pattern",
+        "detail": "It’s the third time you’ve lost your turn tonight.",
+        "meaning": "It’s fine to ask for space to finish. You don’t have to prove anyone meant to interrupt.",
+        "phrase": "“I’d like to finish this bit first.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Offer them the next turn.",
+        "note": "This can help when you both pause. You can still come back to what you wanted to say."
+      },
+      {
+        "text": "Ask to finish your thought.",
+        "note": "A brief, specific request makes it easier for others to leave you space."
+      }
+    ],
+    "detail": "Two people speaking at once",
+    "starter": "“Go ahead. I’d like to add something after you.”"
+  },
+  {
+    "id": "pause",
+    "topic": "talk",
+    "title": "A pause after a question",
+    "keys": "silence waiting processing slow answers time AAC quiet thinking",
+    "refs": [
+      "turn",
+      "access"
+    ],
+    "art": "",
+    "scene": "You ask a friend what they’d like for dinner. Several seconds pass without a reply.",
+    "read": "They may be deciding, putting an answer together or checking that they heard you.",
+    "mix": "Silence can feel long to the person who asked. It gives you no fixed answer.",
+    "cases": [
+      {
+        "label": "Choosing words",
+        "detail": "They start typing on a communication device.",
+        "meaning": "Give them time to finish. Keep speaking to them directly and wait for their message.",
+        "phrase": "“I’m happy to wait.”"
+      },
+      {
+        "label": "Missed words",
+        "detail": "“Sorry, did you say lunch or dinner?”",
+        "meaning": "They’ve identified the part they missed. You can repeat just that part.",
+        "phrase": "“Dinner, later today.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Wait without adding another question.",
+        "note": "Repeating or rephrasing too soon can give them more to process."
+      },
+      {
+        "text": "Offer to write down the choices.",
+        "note": "This can be helpful if they want it. Leave enough time for them to answer the first question."
+      }
+    ],
+    "detail": "Thinking and response time",
+    "starter": "“Take your time. I’m happy to wait.”"
+  },
+  {
+    "id": "join",
+    "topic": "talk",
+    "title": "Joining a group",
+    "keys": "group joining circle party invite social cues outside left out inclusion",
+    "refs": [
+      "patterns",
+      "repair"
+    ],
+    "art": "",
+    "scene": "Two people at a gathering turn towards you and leave a gap in their circle.",
+    "read": "They might be making room for you, shifting position or letting someone pass.",
+    "mix": "An opening can be a chance to check. It’s also okay to stay nearby or move on.",
+    "cases": [
+      {
+        "label": "Your name",
+        "detail": "One says, “We were just talking about your garden!”",
+        "meaning": "They’ve made a connection to you. You can join if you’d like to.",
+        "phrase": "“Oh, the tomatoes? They’re finally growing.”"
+      },
+      {
+        "label": "A private moment",
+        "detail": "One says, “Can we catch up a bit later?”",
+        "meaning": "They’ve asked for time. You can give them space without taking it as a judgement of you.",
+        "phrase": "“Of course. I’ll see you inside.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask, “Mind if I join you?”",
+        "note": "This gives the group a chance to invite you in or ask for a little time."
+      },
+      {
+        "text": "Give a small wave and keep walking.",
+        "note": "A wave can acknowledge people without committing you to a conversation."
+      }
+    ],
+    "detail": "Finding a way into a chat",
+    "starter": "“Mind if I join you?”"
+  },
+  {
+    "id": "end",
+    "topic": "talk",
+    "title": "Finishing a chat",
+    "keys": "leaving goodbye wrapping up conversation ending exit polite nice seeing you",
+    "refs": [
+      "end",
+      "repair"
+    ],
+    "art": "",
+    "scene": "Near the end of a call, your cousin says, “Well, it was lovely to catch up.”",
+    "read": "A positive comment about the chat can help bring it to a close. They might also simply feel glad you called.",
+    "mix": "You don’t have to guess exactly when someone wants to leave. You get to choose an ending too.",
+    "cases": [
+      {
+        "label": "A goodbye",
+        "detail": "“I’ll let you go. Speak soon!”",
+        "meaning": "There’s a clear goodbye. It’s fine to keep yours short too.",
+        "phrase": "“Lovely to hear you. Bye!”"
+      },
+      {
+        "label": "Another thought",
+        "detail": "“Before I forget, how was your interview?”",
+        "meaning": "There’s a new question. You can answer or save it for later if you need to go.",
+        "phrase": "“I’ve got to run. Can I tell you tomorrow?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Return the warm goodbye.",
+        "note": "An ending can be kind and brief. Another topic can wait."
+      },
+      {
+        "text": "Ask if there’s time for one last question.",
+        "note": "This gives them a way to say whether they’re available. Let it wait if they need to leave."
+      }
+    ],
+    "detail": "Leaving a conversation",
+    "starter": "“I need to go now. It was good to talk.”"
+  },
+  {
+    "id": "comfort",
+    "topic": "talk",
+    "title": "Listening or helping?",
+    "keys": "advice venting support empathy upset problem fixing friend sad",
+    "refs": [
+      "repair",
+      "sharing"
+    ],
+    "art": "",
+    "scene": "A friend sighs and tells you about a difficult day at work.",
+    "read": "They may want to be heard, think through a problem together or just sit with someone.",
+    "mix": "Telling you about a problem doesn’t always mean they want solutions.",
+    "cases": [
+      {
+        "label": "Just listening",
+        "detail": "“I just need to get this out.”",
+        "meaning": "You can acknowledge what happened without trying to change it.",
+        "phrase": "“That sounds like a long day. I’m here.”"
+      },
+      {
+        "label": "Looking for ideas",
+        "detail": "“How would you handle the meeting?”",
+        "meaning": "They’re inviting suggestions. You can offer one and check if it fits.",
+        "phrase": "“I might write down the main point first. Would that help?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask, “Would ideas or listening help?”",
+        "note": "Offering options lets them choose. They might also say they don’t know yet."
+      },
+      {
+        "text": "Say, “That sounds hard,” and pause.",
+        "note": "A short acknowledgement leaves room for them to continue. You can share your own limits if needed."
+      }
+    ],
+    "detail": "Advice and empathy",
+    "starter": "“Would you like ideas, or would listening help?”"
+  },
+  {
+    "id": "repair",
+    "topic": "talk",
+    "title": "Missing part of a plan",
+    "keys": "clarifying confusion directions meeting place asking repeat misunderstanding",
+    "refs": [
+      "repair",
+      "access"
+    ],
+    "art": "",
+    "scene": "Someone says, “Meet me over there after the session.” You can see two entrances.",
+    "read": "They might mean the main door or the side gate. They might assume you both use the same route.",
+    "mix": "Having to check a detail is a normal part of making plans together.",
+    "cases": [
+      {
+        "label": "A landmark",
+        "detail": "They add, “By the red bench.”",
+        "meaning": "You can repeat the location in your own words to check it matches.",
+        "phrase": "“The side gate by the bench?”"
+      },
+      {
+        "label": "No clear view",
+        "detail": "The crowd hides both doors.",
+        "meaning": "You can choose a landmark you both know or use a written message.",
+        "phrase": "“Can you send me the meeting spot?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Name the two entrances.",
+        "note": "A choice between two places narrows down exactly what was unclear."
+      },
+      {
+        "text": "Propose your own meeting point.",
+        "note": "You can solve the problem together even if you never find out where “there” was."
+      }
+    ],
+    "detail": "Asking for a detail",
+    "starter": "“Do you mean the main door or the side gate?”"
+  },
+  {
+    "id": "greeting",
+    "topic": "space",
+    "title": "A wave instead of a hug",
+    "keys": "personal space saying hello greeting hugging handshake touch boundaries wave park",
+    "refs": [
+      "hello",
+      "bound",
+      "space"
+    ],
+    "art": "park",
+    "scene": "You meet a friend in the park. You usually hug. Today they wave from a few steps away.",
+    "read": "They may want a greeting from a distance, have their hands full or simply be saying hello.",
+    "mix": "A hug last time doesn’t mean a hug is welcome today. A wave is already a greeting.",
+    "cases": [
+      {
+        "label": "A preference",
+        "detail": "“I’m skipping hugs today.”",
+        "meaning": "That’s enough information. You can keep your distance and still be warm.",
+        "phrase": "“Good to see you!”"
+      },
+      {
+        "label": "An invitation",
+        "detail": "“Would you like a hug?” You’d prefer to wave.",
+        "meaning": "You get to choose too. A friendly answer can include your own boundary.",
+        "phrase": "“I’m happy with a wave today.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Wave back from where you are.",
+        "note": "This returns the greeting without assuming touch. You can carry on chatting from here."
+      },
+      {
+        "text": "Say, “It’s lovely to see you.”",
+        "note": "Words can express the warmth you might usually show with a hug."
+      }
+    ],
+    "detail": "Greetings and choice",
+    "starter": "“It’s lovely to see you!”"
+  },
+  {
+    "id": "step",
+    "topic": "space",
+    "title": "A step back",
+    "keys": "stepping away distance rejection personal bubble standing too close queue",
+    "refs": [
+      "space",
+      "myths"
+    ],
+    "art": "",
+    "scene": "While you’re talking, someone takes a step back.",
+    "read": "They may want more room, need a clearer view or be making space for someone else.",
+    "mix": "A change in distance can feel personal. You can leave the extra room without deciding why they moved.",
+    "cases": [
+      {
+        "label": "A busy path",
+        "detail": "Someone with a suitcase is passing between you.",
+        "meaning": "They may be clearing the path. Wait to see where they settle.",
+        "phrase": "“Shall we stand out of the way?”"
+      },
+      {
+        "label": "A request",
+        "detail": "“Can we have a bit more space?”",
+        "meaning": "Give them room. No explanation is needed.",
+        "phrase": "“Of course. I’ll stay here.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Stay where you are.",
+        "note": "This keeps the space they made. You don’t need to follow them."
+      },
+      {
+        "text": "Move a little to the side.",
+        "note": "If the path is busy, this can help. Keep the distance they’ve chosen."
+      }
+    ],
+    "detail": "Distance and comfort",
+    "starter": "“I’ll give you a little more room.”"
+  },
+  {
+    "id": "reach",
+    "topic": "space",
+    "title": "Reaching to help",
+    "keys": "touch help wheelchair mobility aid consent bag coat taking over permission",
+    "refs": [
+      "bound",
+      "access"
+    ],
+    "art": "",
+    "scene": "Someone is adjusting a heavy bag on their wheelchair. You’re close enough to reach it.",
+    "read": "They may have their own way to move it or appreciate a specific offer of help.",
+    "mix": "Seeing effort doesn’t give you permission to move a person, their chair or their belongings.",
+    "cases": [
+      {
+        "label": "A clear request",
+        "detail": "“Would you lift that blue bag onto the bench?”",
+        "meaning": "If you’re able to help, do just what they asked. Leave the chair where it is.",
+        "phrase": "“Yes, the blue one onto the bench.”"
+      },
+      {
+        "label": "No answer",
+        "detail": "They don’t respond to your offer.",
+        "meaning": "There is no clear agreement. Leave their things alone and keep the path open.",
+        "phrase": "“I’ll be just over here.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Offer once and wait.",
+        "note": "A specific offer leaves control with the person. Wait for a clear yes in their way of communicating."
+      },
+      {
+        "text": "Give them space.",
+        "note": "Making room can be useful by itself. They can ask for help if they want it."
+      }
+    ],
+    "detail": "Offering help",
+    "starter": "“Would you like a hand with that bag?”"
+  },
+  {
+    "id": "stop",
+    "topic": "space",
+    "title": "Pulling a hand away",
+    "keys": "touch consent freeze still pulling away holding hands stop body boundary",
+    "refs": [
+      "bound"
+    ],
+    "art": "",
+    "scene": "You’re holding hands. The other person goes still and starts to pull their hand back.",
+    "read": "They may need to move, feel uncomfortable or want the contact to end. Let go now.",
+    "mix": "You don’t need to know the reason before stopping. Silence or stillness is not a yes.",
+    "cases": [
+      {
+        "label": "They need space",
+        "detail": "“I’d like some space.”",
+        "meaning": "Respect the request. They don’t owe you an explanation.",
+        "phrase": "“Okay, I’ll give you space.”"
+      },
+      {
+        "label": "A new choice",
+        "detail": "“I needed my pocket. Want to hold hands again?”",
+        "meaning": "Only start again if you both freely want to. You can choose to keep walking separately.",
+        "phrase": "“I’m happy walking like this.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Let go and leave some space.",
+        "note": "This responds to the movement immediately. It leaves them free to say more or simply move on."
+      },
+      {
+        "text": "Let go, then ask if they’re okay.",
+        "note": "Stopping comes first. Keep any check-in brief and let them decide if they want to answer."
+      }
+    ],
+    "detail": "When contact changes",
+    "starter": "“I’ll stop. Would you like some space?”"
+  },
+  {
+    "id": "point",
+    "topic": "culture",
+    "title": "Showing the way",
+    "keys": "pointing hands directions Papua New Guinea Yupno Ghana gestures station",
+    "refs": [
+      "culture",
+      "point",
+      "repair"
+    ],
+    "art": "culture",
+    "scene": "You ask for directions at a station. Someone gestures down the path with an open hand. There are two ways to go.",
+    "read": "They might mean a path or a landmark beyond it. People point in different ways. In one study, Yupno speakers in Papua New Guinea often used their head or nose, while US students used an index finger.",
+    "mix": "It’s easy to miss a direction if you’re waiting for the gesture familiar to you. The person in this scene could be from anywhere.",
+    "cases": [
+      {
+        "label": "A landmark",
+        "detail": "“See the red train? That’s yours.”",
+        "meaning": "You have a destination. You can still check which path gets you there.",
+        "phrase": "“Is the left path the way to that train?”"
+      },
+      {
+        "label": "A head movement",
+        "detail": "They tip their head towards the bridge and say, “Over there.”",
+        "meaning": "Their head movement may point the way. A quick question can confirm the route.",
+        "phrase": "“Do I cross the bridge?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Check one landmark.",
+        "note": "A specific question gives them an easy way to correct the route, whichever gesture they use."
+      },
+      {
+        "text": "Ask them to show you on a map.",
+        "note": "A shared map can make directions clearer if you both find maps useful."
+      }
+    ],
+    "detail": "Hands, heads and directions",
+    "starter": "“Do you mean the path by the bridge?”"
+  },
+  {
+    "id": "contact",
+    "topic": "culture",
+    "title": "How much eye contact?",
+    "keys": "respect gaze direct eyes staring Japan Finland cultural differences autistic masking",
+    "refs": [
+      "look",
+      "eyes"
+    ],
+    "art": "",
+    "scene": "Someone says, “I’m listening,” while looking slightly to the side. You’re used to more direct eye contact.",
+    "read": "Direct gaze can feel friendly, intense or distracting. In one study, participants in Japan and Finland differed on average in how approachable a person making eye contact seemed.",
+    "mix": "A group average cannot tell you what feels respectful to this listener. Believe what they tell you about their attention.",
+    "cases": [
+      {
+        "label": "Their preference",
+        "detail": "“I can follow better when I look away.”",
+        "meaning": "Let them listen in a way that works. There’s no need to ask for eye contact.",
+        "phrase": "“Thanks for telling me. I’ll carry on.”"
+      },
+      {
+        "label": "Your preference",
+        "detail": "You also find it easier to listen while looking at something else.",
+        "meaning": "You can share that if you want to. Neither person has to perform attention.",
+        "phrase": "“I’m listening too. I’m going to look at my notes.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Continue with the conversation.",
+        "note": "They’ve told you they’re listening. You can trust that without an eye contact test."
+      },
+      {
+        "text": "Offer to sit side by side.",
+        "note": "This can make direct gaze optional for both of you. They can choose what suits them."
+      }
+    ],
+    "detail": "Different ideas of respect",
+    "starter": "“I’m listening. I find it easier to look at my notes.”"
+  },
+  {
+    "id": "responses",
+    "topic": "culture",
+    "title": "Little listening sounds",
+    "keys": "Japanese English American US mm hmm aizuchi backchannels interruption listening yes",
+    "refs": [
+      "listen",
+      "nod"
+    ],
+    "art": "",
+    "scene": "While you describe your weekend, a new friend says “mm” or “yeah” every few words.",
+    "read": "They might be encouraging you or trying to join in. In one study of English conversations, Japanese listeners gave several kinds of short responses more often than listeners from the US Midwest.",
+    "mix": "Those were patterns in one sample. A brief “yeah” can show attention without agreeing to a plan.",
+    "cases": [
+      {
+        "label": "During a story",
+        "detail": "Their “mm” fits into a tiny gap. They wait for the rest.",
+        "meaning": "They may be showing that they’re following you.",
+        "phrase": "“And then we finally found the beach.”"
+      },
+      {
+        "label": "A new sentence",
+        "detail": "They start, “Yeah, I went there…” and stop.",
+        "meaning": "There might be a story they’d like to add. You can offer a turn.",
+        "phrase": "“Have you been there too?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Finish the sentence and pause.",
+        "note": "This leaves an opening if they want to speak without treating every sound as an interruption."
+      },
+      {
+        "text": "Ask what they were going to say.",
+        "note": "This can help if you heard the start of a thought. It’s fine if they were simply listening."
+      }
+    ],
+    "detail": "Sounds like “mm” and “yeah”",
+    "starter": "“Did you want to add something?”"
+  },
+  {
+    "id": "justnow",
+    "topic": "culture",
+    "title": "When is “just now”?",
+    "keys": "South Africa South African English time now now later language regional expression dialect",
+    "refs": [
+      "now",
+      "repair"
+    ],
+    "art": "",
+    "scene": "A teammate says, “I’ll send it just now.” You need the file before a meeting.",
+    "read": "In South African English, “just now” can mean a little later. A listener might expect it immediately. The phrase alone gives no exact deadline.",
+    "mix": "Different uses of familiar words can look like a broken promise when no time was agreed.",
+    "cases": [
+      {
+        "label": "Time matters",
+        "detail": "The meeting begins in ten minutes.",
+        "meaning": "Name the time you need. Check whether that works for them.",
+        "phrase": "“Could you send it by 10 o’clock?”"
+      },
+      {
+        "label": "No rush",
+        "detail": "You won’t open the file until tomorrow.",
+        "meaning": "A broad window may be enough. You can let them know there’s time.",
+        "phrase": "“Any time today is fine, thanks.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Ask for an approximate time.",
+        "note": "This separates a language difference from the practical question of when the file will arrive."
+      },
+      {
+        "text": "Explain your deadline.",
+        "note": "A concrete deadline gives them a chance to say what’s possible. You can make another plan if needed."
+      }
+    ],
+    "detail": "Time in South African English",
+    "starter": "“What time do you think it will be ready?”"
+  },
+  {
+    "id": "custom",
+    "topic": "culture",
+    "title": "More than hello",
+    "keys": "greetings small talk how are you family Samoa ritual custom politeness",
+    "refs": [
+      "hello",
+      "repair"
+    ],
+    "art": "",
+    "scene": "A neighbour greets you by asking how your family is. You’re not sure how much detail to share.",
+    "read": "It could be a familiar greeting or an invitation to talk. One researcher described four kinds of greeting in a single Samoan community. A place rarely has just one custom.",
+    "mix": "Someone’s background can’t tell you how long they want to chat. You can keep family details private.",
+    "cases": [
+      {
+        "label": "Walking past",
+        "detail": "They keep walking and wave.",
+        "meaning": "A short reply fits a passing greeting. You can be warm without sharing personal news.",
+        "phrase": "“Lovely to see you. How are you?”"
+      },
+      {
+        "label": "Stopping to talk",
+        "detail": "They stop and ask how your sister’s move went.",
+        "meaning": "They’ve opened a more specific topic. You can choose how much to share.",
+        "phrase": "“She’s settled in, thanks for asking.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Return a brief greeting.",
+        "note": "This acknowledges the person. You can wait to see whether there’s a follow-up."
+      },
+      {
+        "text": "Share a small detail if you want to.",
+        "note": "A single detail can open a conversation. There’s no obligation to give a full update."
+      }
+    ],
+    "detail": "Greetings and small talk",
+    "starter": "“Lovely to see you. How have you been?”"
+  },
+  {
+    "id": "distance",
+    "topic": "culture",
+    "title": "Finding a comfortable distance",
+    "keys": "personal space distance culture countries comfort strangers standing near",
+    "refs": [
+      "space",
+      "myths"
+    ],
+    "art": "",
+    "scene": "At a community event, a guest stands closer than you’re used to while talking.",
+    "read": "They may be trying to hear or this may feel like an ordinary distance to them. A survey across 42 countries found variation in preferred distances, including by how well people knew each other.",
+    "mix": "There’s no universal distance to copy. Your comfort matters even if someone else has a different custom.",
+    "cases": [
+      {
+        "label": "A noisy room",
+        "detail": "Music is loud near your table.",
+        "meaning": "A quieter spot might make it easier to hear each other from further apart.",
+        "phrase": "“Shall we move away from the speaker?”"
+      },
+      {
+        "label": "Your boundary",
+        "detail": "You’d still like more space in the quiet area.",
+        "meaning": "You can express a preference without making a judgement about theirs.",
+        "phrase": "“I’m more comfortable with a bit more room.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Take a step back.",
+        "note": "Adjusting your own position is fine. If they follow, you can make the preference clear in words."
+      },
+      {
+        "text": "Ask for more space.",
+        "note": "A simple request describes what would help. You don’t need to explain or defend your culture."
+      }
+    ],
+    "detail": "Customs and personal space",
+    "starter": "“I’m more comfortable with a bit more room.”"
+  },
+  {
+    "id": "period",
+    "topic": "digital",
+    "title": "A very short text",
+    "keys": "message punctuation full stop period okay k ok. chat angry curt unsaid",
+    "refs": [
+      "period",
+      "repair"
+    ],
+    "art": "message",
+    "scene": "On the train, you get a reply to your plans. It just says “Okay.”",
+    "read": "A full stop after a short message can feel abrupt to some readers. It may also be the sender’s usual punctuation or a quick reply while busy.",
+    "mix": "How a message feels to read and how the sender felt while writing it are separate questions.",
+    "cases": [
+      {
+        "label": "A single plan",
+        "detail": "You’d asked, “Still meeting at six?”",
+        "meaning": "You have a reply to one clear question. You can confirm the plan without decoding the punctuation.",
+        "phrase": "“Great, see you at six.”"
+      },
+      {
+        "label": "Two options",
+        "detail": "You’d asked, “Six or seven?”",
+        "meaning": "“Okay” leaves the time unclear. Ask for the missing part.",
+        "phrase": "“Which time works better?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Reread your original question.",
+        "note": "This helps you check whether a practical detail is missing before guessing at the tone."
+      },
+      {
+        "text": "Send one clear follow-up.",
+        "note": "You can check the plan directly. There’s no need to ask the sender to account for a full stop."
+      }
+    ],
+    "detail": "Punctuation and tone",
+    "starter": "“Just checking, does six work for you?”"
+  },
+  {
+    "id": "lag",
+    "topic": "digital",
+    "title": "Talking over a video call",
+    "keys": "Zoom video chat online overlap delay interrupt lag work",
+    "refs": [
+      "lag",
+      "turn"
+    ],
+    "art": "",
+    "scene": "On a video call, each time you start answering, the other person starts talking too.",
+    "read": "A connection delay can give you both the impression that there’s a gap. You may also be finding a shared rhythm.",
+    "mix": "What sounds like an interruption on one side can sound like silence on the other.",
+    "cases": [
+      {
+        "label": "A frozen picture",
+        "detail": "The picture stops and the sound catches up.",
+        "meaning": "There’s a practical reason to try another way to take turns.",
+        "phrase": "“I think there’s a delay. You go first.”"
+      },
+      {
+        "label": "A busy call",
+        "detail": "Several people have questions.",
+        "meaning": "An agreed order or typed chat can make space for more voices.",
+        "phrase": "“Could we take one question at a time?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Leave a little space before replying.",
+        "note": "An extra pause may help with a delay. If it keeps happening, you can name the problem."
+      },
+      {
+        "text": "Put your point in the chat.",
+        "note": "This can preserve your thought while someone else speaks. Check that everyone can access the chat."
+      }
+    ],
+    "detail": "Pauses on a video call",
+    "starter": "“I think there’s a delay. You go first.”"
+  },
+  {
+    "id": "unanswered",
+    "topic": "digital",
+    "title": "Waiting for a reply",
+    "keys": "text unread seen read receipt ghosting silence anxiety delayed late response",
+    "refs": [
+      "repair",
+      "end"
+    ],
+    "art": "",
+    "scene": "Your message shows as read. Hours have passed without a reply to your invitation.",
+    "read": "They may be checking their plans, need time to respond or prefer not to join. A read receipt doesn’t tell you which.",
+    "mix": "A delay gives you no clear answer. You can make plans without deciding what they think of you.",
+    "cases": [
+      {
+        "label": "A booking",
+        "detail": "You need a final number before six.",
+        "meaning": "A single message can explain the deadline and what you’ll do without an answer.",
+        "phrase": "“I’ll book at six. Let me know by then if you’d like a seat.”"
+      },
+      {
+        "label": "A casual idea",
+        "detail": "There’s no booking and no deadline.",
+        "meaning": "You can leave the invitation open and get on with your day.",
+        "phrase": "“No rush. We can pick a day later.”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Leave the message as it is.",
+        "note": "It’s fine to wait or make your own plan. You don’t need to solve the silence."
+      },
+      {
+        "text": "Clarify a real deadline once.",
+        "note": "If timing matters, state what will happen. Give them room to decline or leave it unanswered."
+      }
+    ],
+    "detail": "Time and read receipts",
+    "starter": "“I’m booking at six if you’d like to join us.”"
+  },
+  {
+    "id": "camera",
+    "topic": "digital",
+    "title": "A camera goes off",
+    "keys": "online meeting video call camera off remote work listening participation sensory",
+    "refs": [
+      "access",
+      "sharing"
+    ],
+    "art": "",
+    "scene": "Halfway through an online meeting, someone switches off their camera.",
+    "read": "They may need privacy, less visual input or a steadier connection. They might also have stepped away.",
+    "mix": "A camera setting gives very little information about who is following a discussion.",
+    "cases": [
+      {
+        "label": "An active chat",
+        "detail": "They type a question about the slide.",
+        "meaning": "Their question is a way of taking part. Read it and respond to the point they made.",
+        "phrase": "“Thanks for asking. I’ll go over that example.”"
+      },
+      {
+        "label": "A decision",
+        "detail": "The group needs everyone’s view before choosing a date.",
+        "meaning": "Invite a clear response through a channel everyone can use. Avoid counting silence as agreement.",
+        "phrase": "“Can everyone share a date by voice or message?”"
+      }
+    ],
+    "replies": [
+      {
+        "text": "Continue and watch for chat messages.",
+        "note": "This makes space for a different way of contributing without asking anyone to explain their camera choice."
+      },
+      {
+        "text": "Offer the whole group another way to reply.",
+        "note": "A group invitation can be helpful if a decision matters. Allow time to type a response."
+      }
+    ],
+    "detail": "Being present online",
+    "starter": "“You’re welcome to reply by voice or in the chat.”"
+  }
+]

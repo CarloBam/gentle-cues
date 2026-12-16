@@ -1,0 +1,164 @@
+{
+  "patterns": {
+    "title": "Nonverbal communication",
+    "by": "Hall, Horgan & Murphy · 2019",
+    "note": "A review of how people use and interpret voice, movement, gaze and distance. People and situations vary.",
+    "url": "https://doi.org/10.1146/annurev-psych-010418-103145"
+  },
+  "myths": {
+    "title": "Common body language myths",
+    "by": "Patterson, Fridlund & Crivelli · 2023",
+    "note": "This review challenges fixed translations of posture, personal space and supposed signs of lying.",
+    "url": "https://doi.org/10.1177/17456916221148142"
+  },
+  "face": {
+    "title": "Faces and feelings",
+    "by": "Barrett and colleagues · 2019",
+    "note": "The same facial movement can occur in different emotions and situations. A face alone cannot tell us exactly how someone feels.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6640856/"
+  },
+  "gaze": {
+    "title": "Looking away while thinking",
+    "by": "Doherty-Sneddon and colleagues · 2012",
+    "note": "Participants answering questions looked away more while thinking. A question task is only one kind of conversation.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3627297/"
+  },
+  "eyes": {
+    "title": "What eye contact feels like",
+    "by": "Journal of Autism and Developmental Disorders · interviews with autistic adults",
+    "note": "People described connection as well as effort. For some, deliberate eye contact competes with listening or thinking.",
+    "url": "https://doi.org/10.1007/s10803-024-06296-4"
+  },
+  "movement": {
+    "title": "Stimming in daily life",
+    "by": "Kapp and colleagues · 2019",
+    "note": "Autistic adults described repetitive movement as a way to manage sensations and emotions. An observer cannot tell its purpose by sight.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6728747/"
+  },
+  "nod": {
+    "title": "Nods during storytelling",
+    "by": "Stivers · 2008",
+    "note": "A nod partway through a story can show connection with the teller’s perspective. It need not settle a new decision.",
+    "url": "https://doi.org/10.1080/08351810701691123"
+  },
+  "laugh": {
+    "title": "The social life of laughter",
+    "by": "Scott and colleagues · 2014",
+    "note": "Laughter can help people connect and manage a conversation. Humour is only one possible reason.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25439499/"
+  },
+  "noise": {
+    "title": "Speaking over noise",
+    "by": "Journal of Speech, Language, and Hearing Research · 2026",
+    "note": "Many speakers raise their voices when background noise increases. This is called the Lombard effect.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42257562/"
+  },
+  "voice": {
+    "title": "How voices carry meaning",
+    "by": "Neuroscience & Biobehavioral Reviews · 2025",
+    "note": "A review of how speech melody carries both linguistic and emotional information. Pitch alone gives an incomplete picture.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40379231/"
+  },
+  "irony": {
+    "title": "Is there an ironic tone of voice?",
+    "by": "Bryant & Fox Tree · 2005",
+    "note": "Listeners drew on several kinds of information. No single tone consistently marked irony.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16416937/"
+  },
+  "hint": {
+    "title": "Indirect requests",
+    "by": "Discourse Processes · everyday requests",
+    "note": "In reading experiments, context affected how people understood hints. A comment can also be just a comment.",
+    "url": "https://doi.org/10.1080/0163853X.2017.1330046"
+  },
+  "turn": {
+    "title": "Gaps between turns",
+    "by": "Stivers and colleagues · 2009",
+    "note": "In conversations in ten languages, people often kept gaps and overlap short. Timing still varied. There is no deadline for answering.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19553212/"
+  },
+  "repair": {
+    "title": "Clearing up confusion",
+    "by": "Dingemanse and colleagues · 2015",
+    "note": "Across 12 languages, people worked together to clear up misunderstandings. Asking about a particular detail is an ordinary part of conversation.",
+    "url": "https://doi.org/10.1371/journal.pone.0136100"
+  },
+  "end": {
+    "title": "When to end a conversation",
+    "by": "Mastroianni and colleagues · 2021",
+    "note": "Across 932 conversations in two studies, people often misjudged when a partner wanted to stop talking.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33649209/"
+  },
+  "space": {
+    "title": "How much space feels comfortable?",
+    "by": "Sorokowska and colleagues · 2017",
+    "note": "In a survey covering 42 countries, preferred distances differed across settings and relationships. The task measured stated preferences.",
+    "url": "https://doi.org/10.1177/0022022117698039"
+  },
+  "bound": {
+    "title": "Respecting boundaries",
+    "by": "RAINN · consent guidance",
+    "note": "Consent needs a clear, willing choice and can change. We apply this principle to everyday touch. The linked resource discusses sexual consent.",
+    "url": "https://rainn.org/5-rules-for-getting-consent/"
+  },
+  "culture": {
+    "title": "Gestures across cultures",
+    "by": "Kita · 2009",
+    "note": "A review of pointing, familiar hand signs and gestures during speech. Which gestures feel natural depends partly on local customs and language.",
+    "url": "https://doi.org/10.1080/01690960802586188"
+  },
+  "point": {
+    "title": "Pointing with more than a hand",
+    "by": "Cooperrider and colleagues · 2018",
+    "note": "Yupno participants in Papua New Guinea often used their head or nose to indicate a direction. US students in the same task favoured the index finger.",
+    "url": "https://doi.org/10.1111/cogs.12585"
+  },
+  "look": {
+    "title": "Looking directly at someone",
+    "by": "Akechi and colleagues · 2013",
+    "note": "In a study with participants in Japan and Finland, groups differed in their average impressions of a person looking directly at them. Individuals vary.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23516627/"
+  },
+  "listen": {
+    "title": "Small listening sounds",
+    "by": "White · 1989",
+    "note": "In a study of English conversations, Japanese listeners used several kinds of brief responses more often than listeners from the US Midwest. This was one sample.",
+    "url": "https://doi.org/10.1017/S0047404500013270"
+  },
+  "hello": {
+    "title": "What greetings do",
+    "by": "Duranti · 1997",
+    "note": "The researcher described four kinds of greeting exchanges in one Samoan community. Even a single community can have several ways to say hello.",
+    "url": "https://doi.org/10.1525/jlin.1997.7.1.63"
+  },
+  "now": {
+    "title": "“Just now” in South Africa",
+    "by": "Dictionary of South African English",
+    "note": "In South African English, “just now” can refer to a time in the future. It need not mean immediately.",
+    "url": "https://dsae.co.za/entry/just-now/e03540"
+  },
+  "period": {
+    "title": "How a full stop can feel",
+    "by": "Computers in Human Behavior · text messages",
+    "note": "Punctuation affected how some readers judged short replies in English. The study measured impressions, without establishing what a sender meant.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0747563217306192"
+  },
+  "lag": {
+    "title": "Delays on video calls",
+    "by": "Seuren and colleagues · 2021",
+    "note": "Delays in video conversations created apparent pauses and overlapping speech. The two sides can experience different timing.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33519050/"
+  },
+  "access": {
+    "title": "Different ways to communicate",
+    "by": "National Autistic Society · practical guidance",
+    "note": "Communication can involve speech, writing, gestures and communication aids. Needs can change from one situation to the next.",
+    "url": "https://www.autism.org.uk/advice-and-guidance/about-autism/autism-and-communication"
+  },
+  "sharing": {
+    "title": "Sharing information",
+    "by": "Crompton and colleagues · 2025",
+    "note": "In one information-sharing task with 311 participants, mixed groups and groups of the same neurotype passed on similar amounts of information. The result concerns this task.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40369213/"
+  }
+}
